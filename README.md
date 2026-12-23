@@ -28,3 +28,5 @@ Copyright 2026 Gareth Wong / gr8.pub.
 Words and drawing: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Code: Apache License 2.0 (see LICENSE and NOTICE).
 Credit "Gareth Wong / gr8.pub", link to https://gr8pub.github.io/flattery-dial/ and say what you changed.
 Linked studies, reports and other third-party material keep their own terms. No endorsement is implied.
+
+- v15 (23 December 2026): test your own chatbot is now the first option (four questions, copy and paste, self-judged, no score, no key). Written replies are the demo. Added California SB 1119 and review wording fixes.
