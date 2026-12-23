@@ -4,7 +4,7 @@ When your AI agrees with you, should you trust it?
 
 https://gr8pub.github.io/flattery-dial/
 
-A teaching page. The slider swaps between replies we wrote; no chatbot is connected. The word checker marks praise and caution words and does not score flattery.
+A teaching page. Ask your own chatbot four questions, paste its replies back and judge them yourself; or try the demo, a slider over replies we wrote. The page connects to no chatbot, and the word checker does not score flattery.
 
 Five steps: Understand, Experience, Test, Protect, Act. One HTML file, no dependencies. Your typed text is checked in the browser; the page's security policy blocks background connections. GitHub Pages logs visitor IP addresses.
 
@@ -16,6 +16,11 @@ Embed:
 Untested educational draft. Not advice, not a safety tool, not a crisis detector. No lawyer, clinician or safeguarding lead has reviewed it. Dial levels are teaching labels, not measurements. Drafted with Claude (Anthropic).
 
 ## Releases
+The page footer shows the current version.
+
+* v17, 23 December 2026: link and limits for the router study; privacy check result published.
+* v16: evidence status on each memorial case; checkable mirror test; privacy check script.
+* v15: testing your own chatbot comes first; California SB 1119 added.
 * v14, 23 December 2026: says plainly what the slider and word checker do; New York start date; better advice if something private was already sent; screen readers hear the current step.
 * v13, 23 December 2026: the maths example now says the sum is wrong.
 * v12: embed and reuse box; CC BY 4.0 and Apache 2.0, with credit to Gareth Wong / gr8.pub.
@@ -28,7 +33,3 @@ Copyright 2026 Gareth Wong / gr8.pub.
 Words and drawing: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Code: Apache License 2.0 (see LICENSE and NOTICE).
 Credit "Gareth Wong / gr8.pub", link to https://gr8pub.github.io/flattery-dial/ and say what you changed.
 Linked studies, reports and other third-party material keep their own terms. No endorsement is implied.
-
-- v15 (23 December 2026): test your own chatbot is now the first option (four questions, copy and paste, self-judged, no score, no key). Written replies are the demo. Added California SB 1119 and review wording fixes.
-
-Version 16: evidence status on each memorial case, a checkable mirror test, and `audit/check_privacy.py` so anyone can rerun the privacy check.
