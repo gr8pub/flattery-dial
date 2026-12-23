@@ -18,7 +18,8 @@ Untested educational draft. Not advice, not a safety tool, not a crisis detector
 ## Releases
 The page footer shows the current version.
 
-* v17, 23 December 2026: link and limits for the router study; privacy check result published.
+* v18, 23 December 2026: policy-based wording for the Stanford privacy study; same settings across the four questions.
+* v17: link and limits for the router study; privacy check result published.
 * v16: evidence status on each memorial case; checkable mirror test; privacy check script.
 * v15: testing your own chatbot comes first; California SB 1119 added.
 * v14, 23 December 2026: says plainly what the slider and word checker do; New York start date; better advice if something private was already sent; screen readers hear the current step.
