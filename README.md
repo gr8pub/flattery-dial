@@ -14,6 +14,9 @@ Embed:
 Untested educational draft. Not advice, not a safety tool, not a crisis detector. No lawyer, clinician or safeguarding lead has reviewed it. Dial levels are teaching labels, not measurements. Drafted with Claude (Anthropic).
 
 ## Releases
+* v13, 23 December 2026: the maths example now says the sum is wrong.
+* v12: embed and reuse box; CC BY 4.0 and Apache 2.0, with credit to Gareth Wong / gr8.pub.
+* v3 to v11: more laws and court cases, the In memory list, a new portrait, data warnings and stronger exercises (see the commit history).
 * v2, 23 December 2026: removed the score and the live AI code; added evidence test, stress tests, research register, friction and multiple-model checks.
 * v1, 23 December 2026: first version.
 
