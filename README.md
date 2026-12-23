@@ -8,7 +8,11 @@ A teaching page. Ask your own chatbot four questions, paste its replies back and
 
 Five steps: Understand, Experience, Test, Protect, Act. One HTML file, no dependencies. Your typed text is checked in the browser; the page's security policy blocks background connections. GitHub Pages logs visitor IP addresses.
 
-Embed:
+Embed the whole tool:
+
+    <iframe src="https://gr8pub.github.io/flattery-dial/" title="Jekyll or Hyde? by Gareth Wong / gr8.pub" width="100%" height="900" loading="lazy" allow="clipboard-write"></iframe>
+
+Or the short demo only (the slider over our written replies):
 
     <iframe src="https://gr8pub.github.io/flattery-dial/embed.html" title="The Flattery Dial" width="100%" height="920" loading="lazy"></iframe>
 
@@ -18,6 +22,7 @@ Untested educational draft. Not advice, not a safety tool, not a crisis detector
 ## Releases
 The page footer shows the current version.
 
+* v19, 23 December 2026: embed code for the whole tool.
 * v18, 23 December 2026: policy-based wording for the Stanford privacy study; same settings across the four questions.
 * v17: link and limits for the router study; privacy check result published.
 * v16: evidence status on each memorial case; checkable mirror test; privacy check script.
