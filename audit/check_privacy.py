@@ -29,6 +29,8 @@ with sync_playwright() as p:
                                        b.forEach(x => x.click()); return b.length; }""")
     page.evaluate(fill, MARK)          # boxes created or cleared by the first pass
     page.evaluate("() => document.querySelectorAll('button').forEach(x => x.click())")
+    record = page.evaluate("""() => { const r = document.getElementById('rec'); if (!r) return false; r.click();
+        const t = document.getElementById('rectext'); if (!t) return false; t.nextElementSibling.click(); return true; }""")
     page.wait_for_timeout(1500)
     stored = page.evaluate("() => JSON.stringify([{...localStorage}, {...sessionStorage}, document.cookie, location.href])")
     cookies = context.cookies()
@@ -38,5 +40,6 @@ print(f"boxes filled: {filled}, buttons clicked: {clicked}")
 print("network-capable or storage code found:", static or "none")
 print("requests other than the page itself:", others or "none")
 print("marker found in storage, cookies or address:", MARK in stored or MARK in str(cookies))
+print("record button made and copied:", record)
 print("page errors:", errors or "none")
 sys.exit(1 if static or others or errors or MARK in stored or MARK in str(cookies) else 0)

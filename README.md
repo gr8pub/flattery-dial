@@ -22,6 +22,7 @@ Untested educational draft. Not advice, not a safety tool, not a crisis detector
 ## Releases
 The page footer shows the current version.
 
+* v22, 23 December 2026: record of your test to keep; clipboard note; link to the test script; AWS wording; sharper second and third questions.
 * v21, 23 December 2026: "start fixing it" card with five questions to copy.
 * v20, 23 December 2026: cognitive surrender card, habit and register entry.
 * v19, 23 December 2026: embed code for the whole tool.
