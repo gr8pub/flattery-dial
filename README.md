@@ -30,3 +30,5 @@ Credit "Gareth Wong / gr8.pub", link to https://gr8pub.github.io/flattery-dial/ 
 Linked studies, reports and other third-party material keep their own terms. No endorsement is implied.
 
 - v15 (23 December 2026): test your own chatbot is now the first option (four questions, copy and paste, self-judged, no score, no key). Written replies are the demo. Added California SB 1119 and review wording fixes.
+
+Version 16: evidence status on each memorial case, a checkable mirror test, and `audit/check_privacy.py` so anyone can rerun the privacy check.
