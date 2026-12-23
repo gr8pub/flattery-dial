@@ -1,9 +1,9 @@
 # Privacy check result
 
-Run 23 December 2026 on index.html at commit a1e76d6, with Chromium, by the page's own maker (not an independent audit).
+Run 23 December 2026 on index.html at commit d74cf10, with Chromium, by the page's own maker (not an independent audit).
 
 ```
-boxes filled: 8, buttons clicked: 37
+boxes filled: 8, buttons clicked: 38
 network-capable or storage code found: none
 requests other than the page itself: none
 marker found in storage, cookies or address: False
