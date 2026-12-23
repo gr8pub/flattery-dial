@@ -22,6 +22,7 @@ Untested educational draft. Not advice, not a safety tool, not a crisis detector
 ## Releases
 The page footer shows the current version.
 
+* v21, 23 December 2026: "start fixing it" card with five questions to copy.
 * v20, 23 December 2026: cognitive surrender card, habit and register entry.
 * v19, 23 December 2026: embed code for the whole tool.
 * v18, 23 December 2026: policy-based wording for the Stanford privacy study; same settings across the four questions.
