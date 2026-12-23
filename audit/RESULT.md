@@ -1,6 +1,6 @@
 # Privacy check result
 
-Run 23 December 2026 on index.html at commit 75ce1eb, with Chromium, by the page's own maker (not an independent audit).
+Run 23 December 2026 on index.html at commit d8dc6c1, with Chromium, by the page's own maker (not an independent audit).
 
 ```
 boxes filled: 8, buttons clicked: 39
