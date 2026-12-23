@@ -17,4 +17,8 @@ Untested educational draft. Not advice, not a safety tool, not a crisis detector
 * v2, 23 December 2026: removed the score and the live AI code; added evidence test, stress tests, research register, friction and multiple-model checks.
 * v1, 23 December 2026: first version.
 
-Reuse licence: not yet chosen.
+## Licence
+Copyright 2026 Gareth Wong / gr8.pub.
+Words and drawing: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Code: Apache License 2.0 (see LICENSE and NOTICE).
+Credit "Gareth Wong / gr8.pub", link to https://gr8pub.github.io/flattery-dial/ and say what you changed.
+Linked studies, reports and other third-party material keep their own terms. No endorsement is implied.
