@@ -22,6 +22,7 @@ Untested educational draft. Not advice, not a safety tool, not a crisis detector
 ## Releases
 The page footer shows the current version.
 
+* v24, 23 December 2026: the dial sits under the face, plays once on opening, and the first screen has fewer words.
 * v23, 23 December 2026: Field Notes footer with links to FixTheWorld, O4M Lens and the AI blog.
 * v22, 23 December 2026: record of your test to keep; clipboard note; link to the test script; AWS wording; sharper second and third questions.
 * v21, 23 December 2026: "start fixing it" card with five questions to copy.
