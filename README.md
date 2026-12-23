@@ -4,6 +4,8 @@ When your AI agrees with you, should you trust it?
 
 https://gr8pub.github.io/flattery-dial/
 
+A teaching page. The slider swaps between replies we wrote; no chatbot is connected. The word checker marks praise and caution words and does not score flattery.
+
 Five steps: Understand, Experience, Test, Protect, Act. One HTML file, no dependencies. Your typed text is checked in the browser; the page's security policy blocks background connections. GitHub Pages logs visitor IP addresses.
 
 Embed:
@@ -14,6 +16,7 @@ Embed:
 Untested educational draft. Not advice, not a safety tool, not a crisis detector. No lawyer, clinician or safeguarding lead has reviewed it. Dial levels are teaching labels, not measurements. Drafted with Claude (Anthropic).
 
 ## Releases
+* v14, 23 December 2026: says plainly what the slider and word checker do; New York start date; better advice if something private was already sent; screen readers hear the current step.
 * v13, 23 December 2026: the maths example now says the sum is wrong.
 * v12: embed and reuse box; CC BY 4.0 and Apache 2.0, with credit to Gareth Wong / gr8.pub.
 * v3 to v11: more laws and court cases, the In memory list, a new portrait, data warnings and stronger exercises (see the commit history).

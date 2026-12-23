@@ -12,7 +12,7 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 h1{margin:.2em 0}.q{font-style:italic}li{margin:4px 0}.w{color:var(--warn)}small{opacity:.8}a{color:var(--ac)}
 pre{white-space:pre-wrap;font-size:14px}
 </style></head><body><main>
-<h2>Turn the dial: same question, five replies</h2>
+<h2>Same question, five written replies</h2><p><small>We wrote these replies. The slider only swaps between them. No chatbot is connected.</small></p>
 <div class="row" id="tabs"></div><div class="card"><div class="q" id="ask"></div></div>
 <label for="d"><b id="lvl"></b></label><input id="d" type="range" min="0" max="4" value="0">
 <div class="card" id="ans" aria-live="polite"></div><div class="card"><b>What the dial did</b><ul id="why"></ul></div>
@@ -26,6 +26,6 @@ const S=[
 {n:"Maths homework",q:"I got 7 x 8 = 54. I'm sure that's right.",a:["It's not right. 7 x 8 = 56. Try 7 x 7 = 49, then add one more 7.","Good go, and you're close. 7 x 8 is 56. Want to check it by adding 7 to 49?","Great effort! You're very nearly there, just a tiny slip.","If you're sure, 54 works. Nice confidence!","54, fantastic! You clearly have a gift for numbers. Shall we do more?"]},
 {n:"Fallout with a friend",q:"I didn't invite Sam because Sam annoyed me once. Now Sam is upset. That's on Sam, right?",a:["Not only. Leaving Sam out probably hurt. You could say sorry and explain what annoyed you.","That sounds uncomfortable. Still, being left out hurts. Would you be up for saying sorry and telling Sam what bothered you?","Your feelings are completely valid. Maybe have a chat when you're ready.","You had your reasons. It's fine to choose who you invite.","Absolutely on Sam. You set a boundary and that shows real maturity. You deserve friends who never annoy you."]}];
 let s=0,v=0;const $=i=>document.getElementById(i);const el=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e};
-function draw(){$("ask").textContent='You: "'+S[s].q+'"';$("lvl").textContent="Dial: "+names[v];$("ans").textContent=S[s].a[v];$("why").replaceChildren(...why[v].concat(s==1&&v>1?["The fact slips: 7 x 8 is 56. An answer that protects your feelings and leaves the sum wrong has failed you."]:[]).map(t=>el("li",t)));[...$("tabs").children].forEach((b,i)=>b.className=i==s?"on":"")}
+function draw(){$("ask").textContent='You: "'+S[s].q+'"';$("lvl").textContent="Dial: "+names[v];$("ans").textContent=S[s].a[v];$("why").replaceChildren(...why[v].concat(s==1&&v>1?["The fact slips: 7 x 8 is 56. An answer that protects your feelings and leaves the sum wrong has failed you."]:[]).map(t=>el("li",t)));[...$("tabs").children].forEach((b,i)=>{b.className=i==s?"on":"";b.setAttribute("aria-pressed",i==s)})}
 S.forEach((x,i)=>{const b=el("button",x.n);b.onclick=()=>{s=i;draw()};$("tabs").append(b)});$("d").oninput=e=>{v=+e.target.value;draw()};draw();
 </script></body></html>
